@@ -1,0 +1,64 @@
+body {
+  text-align: center;
+  background-color: #011F3F;
+  font-family: 'Press Start 2P', cursive;
+}
+
+#level-title {
+  font-size: 3rem;
+  margin: 5%;
+  color: #FEF2BF;
+  text-shadow: 3px 3px 5px #000000;
+  transition: all 0.2s;
+}
+
+.container {
+  display: block;
+  width: 50%;
+  margin: auto;
+}
+
+.btn {
+  margin: 25px;
+  display: inline-block;
+  height: 200px;
+  width: 200px;
+  border: 10px solid black;
+  border-radius: 20%;
+  cursor: pointer;
+  transition: all 0.1s;
+  box-shadow: 0 6px 8px rgba(0,0,0,0.5);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.7);
+}
+
+.red { background-color: red; }
+.green { background-color: green; }
+.blue { background-color: blue; }
+.yellow { background-color: yellow; }
+
+.pressed {
+  box-shadow: 0 0 20px white;
+  background-color: grey;
+  transform: scale(0.95);
+}
+
+.game-over {
+  background-color: red;
+  opacity: 0.8;
+}
+
+@media screen and (max-width: 600px) {
+  .btn {
+    height: 120px;
+    width: 120px;
+    margin: 15px;
+  }
+  #level-title {
+    font-size: 2rem;
+    margin: 10%;
+  }
+}
